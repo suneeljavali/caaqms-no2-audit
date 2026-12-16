@@ -1,0 +1,166 @@
+name,year,undetermined,ppb_days,ug_days,hours_corrected,hours_set_missing,agency,affected_2023_24
+Alipur,2021,0,0,365,0.0,0.0,DPCC,False
+Alipur,2022,0,0,365,0.0,0.0,DPCC,False
+Alipur,2023,0,0,365,0.0,0.0,DPCC,False
+Alipur,2024,0,0,366,0.0,0.0,DPCC,False
+Alipur,2025,0,0,365,0.0,0.0,DPCC,False
+Anand Vihar,2021,4,52,309,0.0,0.0,DPCC,True
+Anand Vihar,2022,0,0,365,0.0,0.0,DPCC,True
+Anand Vihar,2023,21,124,220,2544.0,113.0,DPCC,True
+Anand Vihar,2024,20,0,346,0.0,204.0,DPCC,True
+Anand Vihar,2025,22,0,343,0.0,0.0,DPCC,True
+Ashok Vihar,2021,0,0,365,0.0,0.0,DPCC,True
+Ashok Vihar,2022,1,238,126,0.0,0.0,DPCC,True
+Ashok Vihar,2023,0,365,0,8346.0,0.0,DPCC,True
+Ashok Vihar,2024,1,2,363,48.0,24.0,DPCC,True
+Ashok Vihar,2025,0,0,365,0.0,0.0,DPCC,True
+Aya Nagar,2021,0,365,0,0.0,0.0,IITM,True
+Aya Nagar,2022,0,365,0,0.0,0.0,IITM,True
+Aya Nagar,2023,5,352,8,7979.0,83.0,IITM,True
+Aya Nagar,2024,0,309,57,7273.0,0.0,IITM,True
+Aya Nagar,2025,0,0,365,0.0,0.0,IITM,True
+Bawana,2021,2,298,65,0.0,0.0,DPCC,True
+Bawana,2022,0,365,0,0.0,0.0,DPCC,True
+Bawana,2023,0,365,0,8234.0,0.0,DPCC,True
+Bawana,2024,1,2,363,46.0,23.0,DPCC,True
+Bawana,2025,0,0,365,0.0,0.0,DPCC,True
+CRRI Mathura Road,2021,79,286,0,0.0,0.0,IITM,True
+CRRI Mathura Road,2022,19,346,0,0.0,0.0,IITM,True
+CRRI Mathura Road,2023,8,357,0,7838.0,167.0,IITM,True
+CRRI Mathura Road,2024,72,238,56,5551.0,28.0,IITM,True
+CRRI Mathura Road,2025,0,0,365,0.0,0.0,IITM,True
+DTU,2021,271,0,94,0.0,0.0,CPCB,True
+DTU,2022,155,72,138,0.0,0.0,CPCB,True
+DTU,2023,17,248,100,5575.0,105.0,CPCB,True
+DTU,2024,0,366,0,8472.0,0.0,CPCB,True
+DTU,2025,106,35,224,0.0,0.0,CPCB,True
+Dr. Karni Singh Shooting Range,2021,0,0,365,0.0,0.0,DPCC,True
+Dr. Karni Singh Shooting Range,2022,0,0,365,0.0,0.0,DPCC,True
+Dr. Karni Singh Shooting Range,2023,9,86,270,1965.0,205.0,DPCC,True
+Dr. Karni Singh Shooting Range,2024,145,2,219,46.0,3464.0,DPCC,True
+Dr. Karni Singh Shooting Range,2025,89,0,276,0.0,0.0,DPCC,True
+IGI Airport (T3),2021,126,239,0,0.0,0.0,IITM,True
+IGI Airport (T3),2022,0,365,0,0.0,0.0,IITM,True
+IGI Airport (T3),2023,0,365,0,8371.0,0.0,IITM,True
+IGI Airport (T3),2024,1,309,56,7304.0,24.0,IITM,True
+IGI Airport (T3),2025,171,0,194,0.0,0.0,IITM,True
+IHBAS Dilshad Garden,2021,0,0,365,0.0,0.0,CPCB,False
+IHBAS Dilshad Garden,2022,25,0,340,0.0,0.0,CPCB,False
+IHBAS Dilshad Garden,2023,8,0,357,0.0,0.0,CPCB,False
+IHBAS Dilshad Garden,2024,11,0,355,0.0,0.0,CPCB,False
+IHBAS Dilshad Garden,2025,0,0,365,0.0,0.0,CPCB,False
+ITO,2021,8,0,357,0.0,0.0,CPCB,False
+ITO,2022,84,0,281,0.0,0.0,CPCB,False
+ITO,2023,62,0,303,0.0,0.0,CPCB,False
+ITO,2024,0,1,365,0.0,0.0,CPCB,False
+ITO,2025,0,0,365,0.0,0.0,CPCB,False
+Jahangirpuri,2021,0,0,365,0.0,0.0,DPCC,False
+Jahangirpuri,2022,0,0,365,0.0,0.0,DPCC,False
+Jahangirpuri,2023,0,0,365,0.0,0.0,DPCC,False
+Jahangirpuri,2024,0,0,366,0.0,0.0,DPCC,False
+Jahangirpuri,2025,0,0,365,0.0,0.0,DPCC,False
+Jawaharlal Nehru Stadium,2021,0,0,365,0.0,0.0,DPCC,True
+Jawaharlal Nehru Stadium,2022,11,0,354,0.0,0.0,DPCC,True
+Jawaharlal Nehru Stadium,2023,4,332,29,7567.0,42.0,DPCC,True
+Jawaharlal Nehru Stadium,2024,3,0,363,0.0,44.0,DPCC,True
+Jawaharlal Nehru Stadium,2025,0,0,365,0.0,0.0,DPCC,True
+Lodhi Road,2021,365,0,0,0.0,0.0,IITM,False
+Lodhi Road,2022,365,0,0,0.0,0.0,IITM,False
+Lodhi Road,2023,365,0,0,0.0,0.0,IITM,False
+Lodhi Road,2024,366,0,0,0.0,0.0,IITM,False
+Lodhi Road,2025,365,0,0,0.0,0.0,IITM,False
+Major Dhyan Chand National Stadium,2021,1,324,40,0.0,0.0,DPCC,True
+Major Dhyan Chand National Stadium,2022,0,365,0,0.0,0.0,DPCC,True
+Major Dhyan Chand National Stadium,2023,0,365,0,8398.0,0.0,DPCC,True
+Major Dhyan Chand National Stadium,2024,1,2,363,48.0,24.0,DPCC,True
+Major Dhyan Chand National Stadium,2025,0,0,365,0.0,0.0,DPCC,True
+Mandir Marg,2021,0,0,365,0.0,0.0,DPCC,True
+Mandir Marg,2022,0,0,365,0.0,0.0,DPCC,True
+Mandir Marg,2023,0,86,279,1998.0,0.0,DPCC,True
+Mandir Marg,2024,13,8,345,192.0,35.0,DPCC,True
+Mandir Marg,2025,21,0,344,0.0,0.0,DPCC,True
+Mundka,2021,0,0,365,0.0,0.0,DPCC,False
+Mundka,2022,0,0,365,0.0,0.0,DPCC,False
+Mundka,2023,0,0,365,0.0,0.0,DPCC,False
+Mundka,2024,0,0,366,0.0,0.0,DPCC,False
+Mundka,2025,0,0,365,0.0,0.0,DPCC,False
+NSIT Dwarka,2021,30,0,335,0.0,0.0,CPCB,True
+NSIT Dwarka,2022,11,0,354,0.0,0.0,CPCB,True
+NSIT Dwarka,2023,16,9,340,216.0,381.0,CPCB,True
+NSIT Dwarka,2024,2,1,363,24.0,48.0,CPCB,True
+NSIT Dwarka,2025,26,3,336,0.0,0.0,CPCB,True
+Najafgarh,2021,1,282,82,0.0,0.0,DPCC,True
+Najafgarh,2022,0,365,0,0.0,0.0,DPCC,True
+Najafgarh,2023,0,365,0,8446.0,0.0,DPCC,True
+Najafgarh,2024,1,3,362,72.0,24.0,DPCC,True
+Najafgarh,2025,0,0,365,0.0,0.0,DPCC,True
+Narela,2021,1,13,351,0.0,0.0,DPCC,True
+Narela,2022,0,0,365,0.0,0.0,DPCC,True
+Narela,2023,1,309,55,7198.0,24.0,DPCC,True
+Narela,2024,1,3,362,72.0,24.0,DPCC,True
+Narela,2025,0,0,365,0.0,0.0,DPCC,True
+Nehru Nagar,2021,0,0,365,0.0,0.0,DPCC,False
+Nehru Nagar,2022,0,0,365,0.0,0.0,DPCC,False
+Nehru Nagar,2023,0,0,365,0.0,0.0,DPCC,False
+Nehru Nagar,2024,0,0,366,0.0,0.0,DPCC,False
+Nehru Nagar,2025,0,0,365,0.0,0.0,DPCC,False
+North Campus DU,2021,18,347,0,0.0,0.0,IITM,True
+North Campus DU,2022,9,356,0,0.0,0.0,IITM,True
+North Campus DU,2023,0,365,0,8268.0,0.0,IITM,True
+North Campus DU,2024,1,309,56,7201.0,24.0,IITM,True
+North Campus DU,2025,163,0,202,0.0,0.0,IITM,True
+Okhla Phase-2,2021,0,0,365,0.0,0.0,DPCC,False
+Okhla Phase-2,2022,0,0,365,0.0,0.0,DPCC,False
+Okhla Phase-2,2023,0,0,365,0.0,0.0,DPCC,False
+Okhla Phase-2,2024,0,0,366,0.0,0.0,DPCC,False
+Okhla Phase-2,2025,0,0,365,0.0,0.0,DPCC,False
+Patparganj,2021,1,249,115,0.0,0.0,DPCC,False
+Patparganj,2022,0,0,365,0.0,0.0,DPCC,False
+Patparganj,2023,0,0,365,0.0,0.0,DPCC,False
+Patparganj,2024,0,0,366,0.0,0.0,DPCC,False
+Patparganj,2025,0,0,365,0.0,0.0,DPCC,False
+Pusa,2021,0,0,365,0.0,0.0,DPCC,True
+Pusa,2022,1,26,338,0.0,0.0,DPCC,True
+Pusa,2023,0,365,0,8130.0,0.0,DPCC,True
+Pusa,2024,1,9,356,215.0,24.0,DPCC,True
+Pusa,2025,0,0,365,0.0,0.0,DPCC,True
+R K Puram,2021,0,0,365,0.0,0.0,DPCC,False
+R K Puram,2022,0,0,365,0.0,0.0,DPCC,False
+R K Puram,2023,0,0,365,0.0,0.0,DPCC,False
+R K Puram,2024,0,0,366,0.0,0.0,DPCC,False
+R K Puram,2025,0,0,365,0.0,0.0,DPCC,False
+Rohini,2021,0,365,0,0.0,0.0,DPCC,True
+Rohini,2022,0,365,0,0.0,0.0,DPCC,True
+Rohini,2023,0,365,0,8433.0,0.0,DPCC,True
+Rohini,2024,1,3,362,72.0,24.0,DPCC,True
+Rohini,2025,0,0,365,0.0,0.0,DPCC,True
+Shadipur,2021,10,0,355,0.0,0.0,CPCB,False
+Shadipur,2022,84,0,281,0.0,0.0,CPCB,False
+Shadipur,2023,124,0,241,0.0,0.0,CPCB,False
+Shadipur,2024,117,0,249,0.0,0.0,CPCB,False
+Shadipur,2025,55,0,310,0.0,0.0,CPCB,False
+Sirifort,2021,133,65,167,0.0,0.0,CPCB,True
+Sirifort,2022,45,271,49,0.0,0.0,CPCB,True
+Sirifort,2023,4,215,146,4545.0,77.0,CPCB,True
+Sirifort,2024,1,279,86,6346.0,11.0,CPCB,True
+Sirifort,2025,106,45,214,0.0,0.0,CPCB,True
+Sonia Vihar,2021,0,0,365,0.0,0.0,DPCC,True
+Sonia Vihar,2022,1,44,320,0.0,0.0,DPCC,True
+Sonia Vihar,2023,0,365,0,8193.0,0.0,DPCC,True
+Sonia Vihar,2024,1,3,362,72.0,24.0,DPCC,True
+Sonia Vihar,2025,0,0,365,0.0,0.0,DPCC,True
+Sri Aurobindo Marg,2021,12,0,353,0.0,0.0,DPCC,False
+Sri Aurobindo Marg,2022,0,0,365,0.0,0.0,DPCC,False
+Sri Aurobindo Marg,2023,0,0,365,0.0,0.0,DPCC,False
+Sri Aurobindo Marg,2024,0,0,366,0.0,0.0,DPCC,False
+Sri Aurobindo Marg,2025,0,0,365,0.0,0.0,DPCC,False
+Vivek Vihar,2021,2,276,87,0.0,0.0,DPCC,True
+Vivek Vihar,2022,0,365,0,0.0,0.0,DPCC,True
+Vivek Vihar,2023,14,280,71,6612.0,35.0,DPCC,True
+Vivek Vihar,2024,12,3,351,72.0,288.0,DPCC,True
+Vivek Vihar,2025,0,0,365,0.0,0.0,DPCC,True
+Wazirpur,2021,1,297,67,0.0,0.0,DPCC,True
+Wazirpur,2022,0,365,0,0.0,0.0,DPCC,True
+Wazirpur,2023,0,365,0,8350.0,0.0,DPCC,True
+Wazirpur,2024,1,3,362,72.0,24.0,DPCC,True
+Wazirpur,2025,0,0,365,0.0,0.0,DPCC,True

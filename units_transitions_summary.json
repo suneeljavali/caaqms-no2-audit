@@ -1,0 +1,16 @@
+{
+ "transitions": 191,
+ "stations": 116,
+ "median_step_no2": 0.3714317319442433,
+ "median_step_nox": -0.13653106346028565,
+ "share_consistent_A": 0.33507853403141363,
+ "share_consistent_B": 0.14136125654450263,
+ "share_neither": 0.5235602094240838,
+ "rel_step_median": 0.5261351814485788,
+ "placebo_rel_step_median": 1.0314503823938281e-05,
+ "placebo_abs_p95": 0.5092974128056545,
+ "share_rel_step_beyond_placebo95": 0.5340314136125655,
+ "station_level_p": 1.1109567388655644e-31,
+ "n_station_transition": 116,
+ "n_station_placebo": 119
+}

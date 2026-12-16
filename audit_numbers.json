@@ -1,0 +1,166 @@
+{
+ "daily_regime_match_with_S1": 1.0,
+ "record_rules": {
+  "records": 1446192,
+  "any_channel_missing": 119015,
+  "nox_le_2ppb": 1211,
+  "no2_le_0p5": 753,
+  "classified_ppb": 349649,
+  "classified_ug": 901759,
+  "undetermined_valid": 73805
+ },
+ "affected_stations": 21,
+ "affected_by_agency": {
+  "CPCB": 3,
+  "DPCC": 14,
+  "IITM": 4
+ },
+ "ppb_days_2023_24": 7902,
+ "undetermined_days_affected_2023_24": 378,
+ "hours_corrected_2023_24": 180404,
+ "hours_set_missing_2023_24": 5617,
+ "hours_corrected_by_year": {
+  "2023": 137206,
+  "2024": 43198
+ },
+ "validation": {
+  "n_reference": 10,
+  "n_transitions": 42,
+  "n_stations": 20,
+  "raw_median": 0.6151652738480079,
+  "raw_iqr": [
+   0.42755359619777006,
+   0.8412233691718892
+  ],
+  "cor_median": 0.0016321175399062193,
+  "cor_iqr": [
+   -0.16989203386422727,
+   0.23877318714456916
+  ],
+  "placebo_n": 1180,
+  "placebo_median": -0.00968301627095259,
+  "placebo_iqr": [
+   -0.1715668201245148,
+   0.18642630548424954
+  ],
+  "p_raw_vs0": 9.413270163349807e-11,
+  "p_raw_vs_ln188": 0.8430783107964999,
+  "p_cor_vs0": 0.6292015567078124,
+  "station_median_raw": 0.673402633915656,
+  "station_median_cor": 0.04776901010460264,
+  "station_factor_p05_p95": [
+   1.2478525280283295,
+   2.462137094934182
+  ],
+  "factor_from_median_step": 1.8499623246855175
+ },
+ "seasonal": {
+  "pairs": 290,
+  "stations": 20,
+  "median": 0.6456272199123267,
+  "iqr": [
+   0.3826700024619513,
+   0.8828895212911835
+  ],
+  "station_median": 0.6505219181356169,
+  "p_vs0": 3.814697265625e-06,
+  "p_vs_ln188": 0.8694877624511719,
+  "placebo_n": 474,
+  "placebo_median": 0.034377902756487784,
+  "placebo_iqr": [
+   -0.24758016536172683,
+   0.31846493863369246
+  ]
+ },
+ "trend": {
+  "raw_median_station_change": 27.464955377365396,
+  "raw_n_up": 28,
+  "raw_change_of_median": 41.93487216453147,
+  "raw_change_of_mean": 26.556759418785102,
+  "cor_median_station_change": 6.882162164154537,
+  "cor_n_up": 23,
+  "cor_change_of_median": -6.746392661715062,
+  "cor_change_of_mean": 6.098227449085503,
+  "affected": 21
+ },
+ "trend_vs_k": {
+  "1.0": 38.32228365553119,
+  "1.53": 18.213130453539517,
+  "1.7": 13.06328333863358,
+  "1.85": 7.224387913497332,
+  "1.88": 6.882162164154537,
+  "2.0": 4.969635043987464,
+  "2.32": 0.21951012134284742
+ },
+ "timestamp": {
+  "sr_peak_label": 12,
+  "corr_start": 0.9843269034448997,
+  "corr_end": 0.9405170661938284,
+  "sr_11": 364.1727464507896,
+  "sr_12": 391.2545200500586,
+  "sr_13": 363.78409744082234
+ },
+ "national": {
+  "stations": 537,
+  "station_days": 714231,
+  "classified": 509421,
+  "transitions": 191,
+  "transition_stations": 116,
+  "signed_median": 0.5261351814485788,
+  "signed_iqr": [
+   0.2820047888316621,
+   0.7197413066145149
+  ],
+  "share_positive": 0.8586387434554974,
+  "placebo_n": 234,
+  "placebo_stations": 119,
+  "placebo_median": 1.0314503823950885e-05,
+  "placebo_iqr": [
+   -0.08055872394093294,
+   0.06565113867776814
+  ],
+  "placebo_abs_p95": 0.5092974128056544,
+  "share_beyond_p95": 0.5340314136125655,
+  "share_abs_gt30": 0.8115183246073299,
+  "placebo_share_abs_gt30": 0.11538461538461539,
+  "share_up_gt30": 0.7591623036649214,
+  "share_down_gt30": 0.05235602094240838,
+  "mw_abs_p": 1.1109567388655644e-31,
+  "mw_signed_p": 5.667387534289414e-26,
+  "share_A": 0.33507853403141363,
+  "share_B": 0.14136125654450263,
+  "cluster_station": {
+   "clusters": 116,
+   "median_ci": [
+    0.46809724331849656,
+    0.5749678447814213
+   ],
+   "share_beyond_ci": [
+    0.4622557705200651,
+    0.6113989637305699
+   ]
+  },
+  "cluster_state": {
+   "clusters": 16,
+   "median_ci": [
+    0.4201901149371573,
+    0.5860708180382379
+   ],
+   "share_beyond_ci": [
+    0.3790955934612651,
+    0.6532413151364763
+   ]
+  },
+  "cluster_state_year": {
+   "clusters": 51,
+   "median_ci": [
+    0.45089768560748833,
+    0.5909285613823063
+   ],
+   "share_beyond_ci": [
+    0.41704116246060574,
+    0.650010162601626
+   ]
+  }
+ }
+}
